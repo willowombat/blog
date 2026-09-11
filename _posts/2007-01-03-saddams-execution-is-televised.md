@@ -11,4 +11,4 @@ What the HELL is wrong with you people!!!!!!!!!!!
 
 Are you F***ING KIDDING ME??
 
-There is something seriously wrong with a world where people want to watch that kind of stuff. I'll admit he probly deserved it, but watching it is TOTALLY FUBAR!
+There is something seriously wrong with a world where people want to watch that kind of stuff. I'll admit he probably deserved it, but watching it is TOTALLY FUBAR!

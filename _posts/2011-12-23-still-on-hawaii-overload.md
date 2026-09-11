@@ -7,4 +7,4 @@ comments: true
 categories: [Life]
 tags: life hawaii
 ---
-still on Hawai'i overload, computer burned out, had to get a cheap one from craigslist for like $100, going to NorthShore for Christmas, hopefully will see some whales.
+Still on Hawai'i overload, computer burned out, had to get a cheap one from Craigslist for like $100, going to North Shore for Christmas, hopefully will see some whales.

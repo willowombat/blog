@@ -11,4 +11,4 @@ If the postal service isn't lying, then my new mini-computer/tv box should be ar
 
 <a href="http://woh3.motd.org/wp-content/uploads/2015/09/cenovo.jpg"><img class="alignnone size-full wp-image-1091" src="http://woh3.motd.org/wp-content/uploads/2015/09/cenovo.jpg" alt="cenovo quad core mini pc1" width="400" height="400" /></a>
 
-In case you don't know what that is, check it out here <a href="http://www.gearbest.com/tv-box-mini-pc/pp_187681.html">http://www.gearbest.com/tv-box-mini-pc/pp_187681.html </a>evidently it comes with dual boot Android and Windows 8.1, I don't so much mind the Android, but I cannot abide windows, so, as I said above, that will be remedied almost as soon as I get it.
+In case you don't know what that is, check it out here <a href="http://www.gearbest.com/tv-box-mini-pc/pp_187681.html">http://www.gearbest.com/tv-box-mini-pc/pp_187681.html </a>evidently it comes with dual boot Android and Windows 8.1, I don't so much mind the Android, but I cannot abide Windows, so, as I said above, that will be remedied almost as soon as I get it.

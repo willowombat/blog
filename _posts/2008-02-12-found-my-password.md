@@ -7,4 +7,4 @@ comments: true
 categories: [Uncategorized]
 tags: art
 ---
-I have always preffered this site to myspace, and finally have recovered my password so I can start posting regularly on here again.
+I have always preferred this site to MySpace, and finally have recovered my password so I can start posting regularly on here again.

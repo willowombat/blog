@@ -7,7 +7,7 @@ comments: true
 categories: [Uncategorized]
 tags: math
 ---
-It was just beautiful out at Lake Mead this morning, nice and cool, fresh air, relaxing pace, people were even friendly.Here are some pics of the hike
+It was just beautiful out at Lake Mead this morning, nice and cool, fresh air, relaxing pace, people were even friendly. Here are some pics of the hike
 
 <a title="Head of the Trail" href="http://willharris.files.wordpress.com/2008/03/head-of-the-trail.jpg"><img src="http://willharris.files.wordpress.com/2008/03/head-of-the-trail.jpg" alt="Head of the Trail" width="520" height="390" /></a>
 

@@ -6,6 +6,6 @@ categories: cool
 tags: math
 ---
 
-I found out about this guy from Reddit. I love this guy. A worthy succesor to Bob Ross.
+I found out about this guy from Reddit. I love this guy. A worthy successor to Bob Ross.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/F_Bl7JXQUTg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

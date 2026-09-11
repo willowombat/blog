@@ -8,5 +8,5 @@ categories: [Life]
 tags: technology linux life
 ---
 Yes! It is in fact possible!
-first you need to follow the exact instructions on this page <a href="http://www.vislab.uq.edu.au/ag3/slackware/howto/oracle.html">Oracle on slackware</a> , then follow EVERY single instruction on this page <a>Oracle</a> and you will get this happy screen
+first you need to follow the exact instructions on this page <a href="http://www.vislab.uq.edu.au/ag3/slackware/howto/oracle.html">Oracle on Slackware</a> , then follow EVERY single instruction on this page <a>Oracle</a> and you will get this happy screen
 <img src="http://www.woh3.com/wp-content/uploads/2009/10/slackware13-0-oracleinstall-300x240.png" alt="slackware13-0-oracleinstall" title="slackware13-0-oracleinstall" width="300" height="240" class="aligncenter size-medium wp-image-293" />

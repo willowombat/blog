@@ -9,4 +9,4 @@ tags: nature life
 ---
 <a href="http://www.fathomevents.com/event/doctor-who-and-wings">Doctor Who + Wings | Fathom Events</a>.
 
-Double Feature, two of my favorite things, Dr Who Vs. Cybermen and then a 3D Documentary on Birds. This is gonna be sweet!
+Double Feature, two of my favorite things, Dr. Who vs. Cybermen and then a 3D documentary on birds. This is gonna be sweet!

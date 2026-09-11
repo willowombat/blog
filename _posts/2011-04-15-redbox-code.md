@@ -7,7 +7,7 @@ comments: true
 categories: [Life]
 tags: life
 ---
-Here are some codes for RedBox that give you one free rental for every card you can use:
+Here are some codes for Redbox that give you one free rental for every card you can use:
 <pre><code><ul>
 <li><b>breakroom</b></li>
 <li><b>DVDONME</b></li>

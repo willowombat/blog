@@ -7,9 +7,9 @@ comments: true
 categories: [FreeBSD]
 tags: technology linux
 ---
-Well, this was an interesting experience, and eventually someone on irc channel #freebsd pointed out to me that the wired connection was taking dominance over my wireless connection, so I commented out the eth0 (fxp0) entry in my /etc/rc.conf, it, when it rebooted, it was using only the wireless. :-)
+Well, this was an interesting experience, and eventually someone on IRC channel #freebsd pointed out to me that the wired connection was taking dominance over my wireless connection, so I commented out the eth0 (fxp0) entry in my /etc/rc.conf, and when it rebooted, it was using only the wireless. :-)
 
-It was such a pleasure to see the little green flashing light come one. the kernel recognizes the needed software for Belkin n300 F9L1002v1
+It was such a pleasure to see the little green flashing light come on. the kernel recognizes the needed software for Belkin N300 F9L1002v1
 
 and uses the rsu module, which designates the wireless usb as <strong>rsu0</strong> (you will need to add the module load statement
 <pre><code>
@@ -40,4 +40,4 @@ then reboot, and when the system comes up, do
 <pre><code>
 ifconfig wlan0 up
 </code></pre>
-and you should be running. I added the dhcp6_enable statement because my Comcast Xfinity wireless modem uses ipv6 addressing, your config may not need that.
+and you should be running. I added the dhcp6_enable statement because my Comcast Xfinity wireless modem uses IPv6 addressing, your config may not need that.

@@ -16,4 +16,4 @@ you will get a new window
 
 If your version of Amarok was compiled with MTP support (which is very likely) you will have a MTP device option in the dropdown menu, select it and give your device a name, like "My Zen" or something, save changes and you are done.
 
-If you dont have MTP option in your dropdown then your amarok was not compiled with MTP support, so you need to re-compile it, and in the configure step you need to pass the configure script the additional argument --enable-mtp
+If you don't have MTP option in your dropdown then your Amarok was not compiled with MTP support, so you need to re-compile it, and in the configure step you need to pass the configure script the additional argument --enable-mtp

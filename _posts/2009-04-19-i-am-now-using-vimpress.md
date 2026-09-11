@@ -7,4 +7,4 @@ comments: true
 categories: [Fun, Slackware, Ubuntu]
 tags: linux math
 ---
-This is really wierd, using the commandline editor vi to post things to my wordpress blog, now if I could only figure out how to add pics it would be uber-cool.:BlogSend
+This is really weird, using the commandline editor vi to post things to my WordPress blog, now if I could only figure out how to add pics it would be uber-cool.:BlogSend

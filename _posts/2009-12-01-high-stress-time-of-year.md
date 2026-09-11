@@ -7,4 +7,4 @@ comments: true
 categories: [Uncategorized]
 tags: life
 ---
-finals, inspection at work, christmas, STRESS!!!!!!!!
+finals, inspection at work, Christmas, STRESS!!!!!!!!

@@ -7,4 +7,4 @@ comments: true
 categories: [Life]
 tags: life
 ---
-Packing all this week, moving to Joe's Condo, the final move day is next Saturday the 26th. My be off the net for a few days.
+Packing all this week, moving to Joe's Condo, the final move day is next Saturday the 26th. May be off the net for a few days.

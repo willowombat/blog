@@ -7,6 +7,6 @@ comments: true
 categories: [Life]
 tags: chess gaming life
 ---
-over the past few months I have been seriously addicted to the game Plants versus Zombies, it is a really great game where you plant defensive plants and they prtect you from an onsluaght of zombies, if you have never played it, you need to to, its the best game  out there right now.
+Over the past few months I have been seriously addicted to the game Plants versus Zombies, it is a really great game where you plant defensive plants and they protect you from an onslaught of zombies, if you have never played it, you need to, it's the best game  out there right now.
 
 <a href="http://woh3blog.files.wordpress.com/2010/03/pvz.png"><img class="alignleft size-full wp-image-358" title="pvz" src="http://woh3blog.files.wordpress.com/2010/03/pvz.png" alt="" width="700" height="525" /></a>

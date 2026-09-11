@@ -7,7 +7,7 @@ comments: true
 categories: [Life]
 tags: life art
 ---
-As some of you know I am a Birder, and took part in the recent 2014 Great Backyard Bird Count. While Data is still coming in, there is some interesting data in the new report, below are some snippets from the news letter that I find interesting...
+As some of you know I am a birder, and took part in the recent 2014 Great Backyard Bird Count. While data is still coming in, there is some interesting data in the new report, below are some snippets from the news letter that I find interesting...
 
 
 Top 10 most frequently reported species (number of checklists reporting this species):
@@ -57,4 +57,4 @@ GO CALIFORNIA!!!
 
 Finch numbers are down.
 
-The number Snow Owl sighting in North America are Exploding.
+The number of Snowy Owl sightings in North America is exploding.

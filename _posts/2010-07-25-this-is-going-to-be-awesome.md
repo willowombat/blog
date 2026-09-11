@@ -7,5 +7,5 @@ comments: true
 categories: [Life]
 tags: life
 ---
-the theatrical trailer for the new Tron movie, "Tron Legacy"
+The theatrical trailer for the new Tron movie, "Tron Legacy"
 [youtube http://www.youtube.com/watch?v=6_I70KACh4o&amp;hl=en_US&amp;fs=1]

@@ -7,4 +7,4 @@ comments: true
 categories: [Uncategorized]
 tags: technology
 ---
-well I have just signed up for three classes in the CSN database administration certification. Intro to SQL and Database concepts, A+ software, and IT Project+, with these three courses and the courses I have already taken I am already more than half-way done with the cert.
+Well I have just signed up for three classes in the CSN database administration certification. Intro to SQL and Database concepts, A+ software, and IT Project+, with these three courses and the courses I have already taken I am already more than half-way done with the cert.

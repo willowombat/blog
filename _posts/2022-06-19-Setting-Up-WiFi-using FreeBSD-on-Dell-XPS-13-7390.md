@@ -6,12 +6,12 @@ categories: FreeBSD
 tags: technology linux art
 ---
 
-So I recently install GhostBSD on my Dell XPS 13 7390 and had quite an ordeal setting up wifi. 
+So I recently installed GhostBSD on my Dell XPS 13 7390 and had quite an ordeal setting up WiFi. 
  
-The system was at first unable to load the intel driver, and then loaded the "Killer" driver which is
-what was required but for some reason the wifi was still not being recognized. I found with some research that
+The system was at first unable to load the Intel driver, and then loaded the "Killer" driver which is
+what was required but for some reason the WiFi was still not being recognized. I found with some research that
 a little adjustment was required. The default device was "iwlwifi0". 
-As usual, you need to know your wifi network name and password and add that info to /etc/wpa_supplicant.conf
+As usual, you need to know your WiFi network name and password and add that info to /etc/wpa_supplicant.conf
 <code>
 network={
          ssid="myssid"
@@ -19,7 +19,7 @@ network={
 }
 </code>
 
-then, to get wifi up and running, you need to add two lines to /etc/rc.conf
+then, to get WiFi up and running, you need to add two lines to /etc/rc.conf
 <code>
 wlans_iwlwifi0="wlan0"
 </code><br clear="all">and<br clear="all">

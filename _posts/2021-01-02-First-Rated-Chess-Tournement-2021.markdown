@@ -5,7 +5,7 @@ date:   2021-01-02 09:30:44 -0800
 categories: chess
 tags: chess gaming art
 ---
-**I was fairly dissappointed in my performance for this tournament**<br><br>
+**I was fairly disappointed in my performance for this tournament**<br><br>
 **Game 1.**<br>
 
 <link rel="stylesheet" type="text/css" href="https://pgn.chessbase.com/CBReplay.css"/>
@@ -34,7 +34,7 @@ On this game I flubbed the Knight to d4 move, I was in a decent position and the
 1. e4 e6 2. d4 b6 3. Nc3 Bb7 4. Nf3 Bb4 5. Bd2 Bxc3 6. Bxc3 Bxe4 7. Bd3 Bb7 8. Qe2 Nf6 9. O-O-O d5 10. Bb4 Nbd7 11. h4 c5 12. dxc5 bxc5 13. Ba3 Qa5 14. Bb5 O-O 15. Nd4 Rfc8 16. Bxd7 Nxd7 17. Nf3 Ba6 18. Qd2 Qxd2+ 19. Rxd2 c4 20. c3 Nc5 21. g4 Nd3+ 22. Kb1 Rab8 23. Nd4 Rb6 24. g5 Nc5 25. Bxc5 Rxc5 26. f4 Bc8 27. Kc1 a5 28. h5 a4 29. g6 fxg6 30. hxg6 h6 31. Rf1 Rb8 32. f5 exf5 33. Nxf5 Bxf5 34. Rxf5 Rf8 35. Rfxd5 Rcc8 36. Rd6 Rf6 37. Rd8+ Rxd8 38. Rxd8+ Rf8 39. Rd6 Rf1+ 40. Kc2 Rf2+ 41. Kc1 Rf1+ 42. Kc2 Rf2+ 43. Rd2 Rxd2+ 44. Kxd2 Kf8 45. Kc2 Ke7 46. b3 axb3+ 47. axb3 cxb3+ 48. Kxb3 Kd6 49. Kc4 Kc6 50. Kd4 Kd6 51. Kc4 h5 52. Kd4 h4 53. c4 Kc6 54. c5 h3 55. Ke3 h2 0-1
 </div><br><br>
 **Game 2.**
-In this game my first mistake was pushing my queen 9ut to H4. Best move would have been to pull thye Knight back. After that there were plenty of blunders on both sides. <br>
+In this game my first mistake was pushing my queen out to H4. Best move would have been to pull the Knight back. After that there were plenty of blunders on both sides. <br>
 <div class="cbreplay">
 
 [Event "Under 1300 US Chess Online"]
@@ -149,7 +149,7 @@ Pushing my pawns on the right side were all mistakes. This game was just terribl
 1. e4 c5 2. Bc4 Nc6 3. Nf3 e6 4. Nc3 a6 5. d4 cxd4 6. Nxd4 Nge7 7. Nxc6 Nxc6 8. Be3 g6 9. Qf3 Bg7 10. Bd2 Ne5 11. Qe2 Nxc4 12. Qxc4 O-O 13. O-O-O b5 14. Qd3 Bb7 15. f3 Rc8 16. h4 d5 17. g4 dxe4 18. Qxd8 Rfxd8 19. fxe4 Bxc3 20. Bxc3 Rxd1+ 21. Rxd1 Bxe4 22. Re1 f5 23. gxf5 exf5 24. Re3 b4 25. Bxb4 Rxc2+ 26. Kd1 Rxb2 27. a3 Rb1+ 28. Ke2 Rh1 29. Be7 Kf7 30. Bg5 h6 31. Bxh6 Rxh4 32. Bg5 Rh2+ 33. Ke1 Rg2 34. Bf4 Kf6 35. Rb3 Rc2 36. Rb6+ Rc6 37. Rb4 g5 38. Bh2 Bd3 39. Bb8 Bc4 40. a4 f4 41. a5 g4 42. Rb6 Re6+ 43. Rxe6+ Kxe6 44. Bxf4 Kf5 45. Bg3 Ke4 46. Kd2 Kf3 47. Bh2 Kf2 48. Kc3 Bb5 49. Kd4 g3 50. Bxg3+ Kxg3 51. Kc5 Kf3 52. Kb6 Ke3 53. Kc5 Kd3 54. Kb4 Kd4 55. Ka3 Kc5 56. Kb3 Bc6 57. Ka3 Kb5 58. Kb3 Kxa5 59. Ka3 Ba4 60. Ka2 Kb4 61. Kb2 Bb3 62. Kb1 Ka3 63. Ka1 a5 64. Kb1 Bc2+ 65. Ka1 Bd1 66. Kb1 Kb3 67. Ka1 a4 68. Kb1 Ka3 69. Ka1 Kb3 70. Kb1 Kc3 71. Ka1 Kc2 72. Ka2 Kc1 73. Ka3 Kb1 74. Kb4 Kb2 75. Ka5 a3 0-1
 </div><br><br>
 **Game 7.**
-My biggest blunder in this game was pushing my a pawn to backup the b-pawn. At least I pulled a draw. <br>
+My biggest blunder in this game was pushing my a-pawn to back up the b-pawn. At least I pulled a draw. <br>
 <div class="cbreplay">
 
 [Event "Under 1300 US Chess Online"]

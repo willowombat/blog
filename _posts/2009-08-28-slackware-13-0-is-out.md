@@ -7,4 +7,4 @@ comments: true
 categories: [Life]
 tags: linux life
 ---
-<a href="http://www.slackware.com/index.html">slackware 13.0</a> is out! More importantly slackware64 has gone from beta to release! I am downloading iso's as I write this.
+<a href="http://www.slackware.com/index.html">Slackware 13.0</a> is out! More importantly Slackware64 has gone from beta to release! I am downloading ISOs as I write this.

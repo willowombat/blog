@@ -14,7 +14,7 @@ What you need to be considering now, in light of all these revelations from Snow
 
 1.) Sexting - If you have ever sent a naked pic of yourself to anyone, in the last two years or so, that image and that phone record, is now in some government database somewhere, and that record will probably be stored for decades.
 
-2.) Booty Call-If you have ever texted someone or called someone, saying that "yes, I am horny, come over right now." That text or call is now in a government database, and will be for decades to come.
+2.) Booty Call - If you have ever texted someone or called someone, saying that "yes, I am horny, come over right now." That text or call is now in a government database, and will be for decades to come.
 
 3.) If you were ever in a place that you shouldn't have been, or have lied about being at, ie. you were at a bachelor party, strip club, brothel, getting a massage, meeting an "EX", your location, and exact times you were at that location, is now in a government database, and will be for decades to come.
 
@@ -22,15 +22,15 @@ What you need to be considering now, in light of all these revelations from Snow
 
 5.) The NSA now knows your sexual preference and knows exactly how kinky you are. Since they record all traffic to your computer, it doesn't matter if you are using "privacy" mode, or clear your search history and clear your cookies, if an adult video has been viewed on your computer, that record is now in a government database, and will be for decades to come. If you have ever googled something kinky ie. "two girls one cup", the NSA knows you googled it.
 
-6.) They have a reasonably good chance of knowing every computer and every phone you have ever used. simply by the fact that you check your yahoo or google email from a work computer, or friends computer, they know where your work is, and who your friend is.
+6.) They have a reasonably good chance of knowing every computer and every phone you have ever used. Simply by the fact that you check your Yahoo or Google email from a work computer, or friend's computer, they know where your work is, and who your friend is.
 
 7.) Drunk-dial/email - If you have ever sent and email or text that you regretted later, for whatever reason, that record is now in a government database, and will be for decades to come.
 
-8.) File-sharing/Illegal Copyright violations if you have ever used Kazaa, Bittorrent, Gnutella, The Piratebay, ISOhunt, etc to download ANYTHING, music, video, ebooks etc. then that record is now in a government database, and will be for decades to come. (so don't think you got away with it, they could still bust you five years from now.)
+8.) File-sharing/Illegal Copyright violations - if you have ever used Kazaa, Bittorrent, Gnutella, The Piratebay, ISOhunt, etc to download ANYTHING, music, video, ebooks etc. then that record is now in a government database, and will be for decades to come. (so don't think you got away with it, they could still bust you five years from now.)
 
-9.) Keyword violations if your emails, texts, or phone calls contain a keyword violation, ie. "Osama bin laden" or "al-Qaeda" or "Terrorism" not only is that record is now in a government database, and will be for decades to come, but you are now on a more exclusive list of information, that needs personal attention of a designated government agent.
+9.) Keyword violations - if your emails, texts, or phone calls contain a keyword violation, ie. "Osama Bin Laden" or "al-Qaeda" or "Terrorism" not only is that record now in a government database, and will be for decades to come, but you are now on a more exclusive list of information, that needs personal attention of a designated government agent.
 
-10.) <em>They now know everything</em> - if you have ever cheated on your wife, if you have ever cheated on your taxes, if you have ever written to a friend about your stress level or psychological problems, if you have ever emailed your Doctor about a strange growth or burning sensation when you pee, that record is now in a government database, and will be for decades to come.
+10.) <em>They now know everything</em> - if you have ever cheated on your wife, if you have ever cheated on your taxes, if you have ever written to a friend about your stress level or psychological problems, if you have ever emailed your doctor about a strange growth or burning sensation when you pee, that record is now in a government database, and will be for decades to come.
 
 Pretty much every keystroke you have ever made in the last few years, either on phone or keyboard or ATM, has been recorded, and can be compared against a larger database of more specific information to determine virtually EVERYTHING about you.
 Now, how much of this information can be used against you in a court of law is a matter for the courts to decide, and of course, will also be decided by the amount of public outrage.

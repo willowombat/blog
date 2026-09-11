@@ -6,4 +6,4 @@ categories: personal
 tags: ["personal"]
 ---
 
-Joe has type 2 diabetes, I am prediabetic and now we get the phone call that our poor little dog has type 2 diabetes. I guess we're all just diabetic now. Today we meet with vet to learn how to give the dog injections twice a day. Sigh.
+Joe has type 2 diabetes, I am prediabetic and now we get the phone call that our poor little dog has type 2 diabetes. I guess we're all just diabetic now. Today we meet with the vet to learn how to give the dog injections twice a day. Sigh.

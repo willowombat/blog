@@ -7,4 +7,4 @@ comments: true
 categories: [Life]
 tags: life art
 ---
-Finally...after excruciating heat, miserable conditions, and days of manual labor, I have finally moved back over to the university district, My karma cycle in Las Vegas is almost complete since this is where I started out
+Finally...after excruciating heat, miserable conditions, and days of manual labor, I have finally moved back over to the university district, my karma cycle in Las Vegas is almost complete since this is where I started out

@@ -7,4 +7,4 @@ comments: true
 categories: [Life]
 tags: life art math
 ---
-normally I am pretty hesitant to post information like this, but I have found someone very nice to keep me company from time to time. Nice not to be lonely anymore. I have started attending a judo school, but not sure I have picked the best one, still looking for a better one.
+Normally I am pretty hesitant to post information like this, but I have found someone very nice to keep me company from time to time. Nice not to be lonely anymore. I have started attending a judo school, but not sure I have picked the best one, still looking for a better one.
