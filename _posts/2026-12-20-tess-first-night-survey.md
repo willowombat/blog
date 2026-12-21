@@ -22,11 +22,11 @@ By morning, 18 stars had passed the pixel check (the signal really comes from th
 
 | Star | Likely type | Period | Brightness change |
 |---|---|---|---|
-| TIC 269069179 | δ Scuti pulsator | 4.07 hours | 0.5% |
-| TIC 269564720 | δ Scuti pulsator | 1.43 hours | 0.6% |
-| TIC 269336622 | δ Scuti pulsator | 2.02 hours | 0.4% |
+| TIC 269069179 (CD-49 3160) | δ Scuti pulsator | 4.07 hours | 0.5% |
+| TYC 8143-2309-1 | δ Scuti pulsator | 1.43 hours | 0.6% |
+| TYC 8143-2167-1 | δ Scuti pulsator | 2.02 hours | 0.4% |
 | TYC 8143-2597-1 | uncertain: magnetic spotted star or binary | 1.04 days | 0.8% |
-| TYC 8143-2928-1 | uncertain: listed as an emission-line star | 0.83 days | 0.4% |
+| TYC 8143-2928-1 | likely α² CVn (magnetic, chemically peculiar) | 0.83 days | 0.4% |
 
 Three of them are **δ Scuti stars**: stars a bit hotter and bigger than the Sun that pulsate, swelling and shrinking every hour or few. Here's the strongest one, TIC 269069179, with one TESS sector folded on its 4.07-hour period:
 
@@ -34,14 +34,14 @@ Three of them are **δ Scuti stars**: stars a bit hotter and bigger than the Sun
 
 *Brightness against phase, shown twice over. Red dots are averages, grey dots the individual measurements. The period has held steady to better than 0.01% from 2019 to 2025.*
 
-The other two are harder to type. TYC 8143-2597-1 is hot (about 10,000 K) with a lopsided light curve repeating every 1.04 days. That could be an α² Canum Venaticorum star, a hot star with magnetic chemical "spots" rotating into view, or a pair of stars orbiting every 2.08 days. TYC 8143-2928-1's period drifts a little from year to year. SIMBAD lists it as an emission-line star, which opens up more explanations than ordinary starspots.
+TYC 8143-2928-1 turned out to have a label already: SIMBAD lists it as a **chemically peculiar star**, one whose surface shows odd abundances of some elements. Those stars often have strong magnetic fields that gather the elements into patches, and as the star turns the patches rotate in and out of view. That makes it very likely an **α² Canum Venaticorum** variable spinning once every 0.83 days. TYC 8143-2597-1 is harder. It's hot (about 10,000 K) with a lopsided light curve repeating every 1.04 days, which could be the same kind of star or a pair of stars orbiting every 2.08 days.
 
 ## What I've checked
 
 None of the five shows up as variable in VSX, Gaia DR3's variability tables, ASAS-SN, TARS, the TESS eclipsing-binary and pulsator catalogues, or a full VizieR search of every catalogue at their positions. SciX/ADS finds no papers mentioning them by any of their names or Gaia IDs. I checked that the search actually works by adding a star I knew it would find.
 
-What's missing is **SIMBAD**. It answered for two of the stars during the night run, with no variability listed, and it's been down ever since. So these are **candidates**, not discoveries, and they're archived that way in [version 1.3 on Zenodo](https://doi.org/10.5281/zenodo.25392258). The details for every star, including the ones I dropped, are on [GitHub](https://github.com/willowombat/tess-variables/tree/main/results/candidates_2026-12-20).
+The last check was **SIMBAD**, which was down most of the weekend. Its Harvard mirror came back on Sunday evening: none of the five is listed as variable, and the only papers mentioning any of them are large survey catalogues. Last week's two-period star isn't in SIMBAD at all. That's every check I can do from home, but no one else has looked at these yet, so they're still **candidates** rather than discoveries, and they're archived that way in [version 1.3 on Zenodo](https://doi.org/10.5281/zenodo.25392258). The details for every star, including the ones I dropped, are on [GitHub](https://github.com/willowombat/tess-variables/tree/main/results/candidates_2026-12-20).
 
 ## Next
 
-When SIMBAD comes back I'll run the last check on these five and on last week's two-period candidate. Whatever survives goes to VSX when it reopens next year. Meanwhile the survey runs again tonight.
+All six candidates go to VSX when it reopens next year. Meanwhile the survey runs again tonight.
