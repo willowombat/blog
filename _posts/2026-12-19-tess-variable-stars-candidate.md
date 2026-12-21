@@ -6,6 +6,8 @@ categories: astronomy
 tags: [astronomy, tess, variable-stars, python, data]
 ---
 
+> **Update, 20 Dec:** Gaia Data Release 4 (published 2 December) already flags TIC 269402330 as variable, though with no period or type, so the candidate below isn't a new variable. The two periods are still unpublished, and Gaia DR4 resolves the star into two sources half an arcsecond apart, which supports the two-star explanation. More in [the follow-up post]({{ site.baseurl }}/astronomy/2026/12/20/tess-first-night-survey/).
+
 This week I started using free NASA data to look for stars that change brightness but that nobody has catalogued yet. So far it's gone one false start, three independent confirmations of someone else's work, and one candidate that might actually be new. The false start taught me the most, so it's all here.
 
 
